@@ -1,6 +1,6 @@
 ![개인서버가 다운되었습니다.](http://htsv.ipdisk.co.kr:81/list/HDD1/logo.png)
 
-# OSS - MineSweeper 위키에 오신 것을 환영합니다.
+# OSS - MineSweeper 위키에 오신것을 환영합니다
 
 ## 위키 목차
 1. 원본 OSS 정보
