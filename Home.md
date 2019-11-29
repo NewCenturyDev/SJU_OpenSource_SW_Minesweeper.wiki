@@ -1,4 +1,4 @@
-![개인서버가 다운되었습니다.](http://htsv.ipdisk.co.kr:81/list/HDD1/logo.png)
+![개인서버가 다운되었습니다.](http://htsv.ipdisk.co.kr:81/list/HDD1/MineSweeper/logo.png)
 
 # OSS - MineSweeper 위키에 오신것을 환영합니다
 
